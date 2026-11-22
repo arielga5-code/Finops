@@ -49,3 +49,7 @@ date_observed,zone,source,neighborhood,street,house_no,rooms,sqm,floor,price_ils
 2026-11-15,core,realta-live,רחובות המדע,פרופ' אפרים קציר,,5,124,1,8500,unknown,unknown,excluded,medium,"DELISTED between 12 and 15 Nov after roughly 48 days on market. Outcome unknown - it may have been let at or below 8,500, or withdrawn unlet. This was the closest comp to the subject unit, so its removal is why the remaining median jumps"
 2026-11-15,core,realta-live,רחובות המדע,פרופ' אפרים קציר,,4,98,4,7500,unknown,unknown,excluded,medium,4 rooms - context only. 16 days
 2026-11-15,core,realta-live,רחובות המדע,פרופ' אהרן צ'חנובר,11,4,161,8,12000,unknown,unknown,excluded,medium,"4 rooms - context only. RE-LISTED: refreshed 11 hours ago after 22 days, with no price change"
+2026-11-22,core,realta-live,רחובות המדע,,,5,161,8,12000,unknown,unknown,active,medium,"Still listed, now 27 days. No price cut"
+2026-11-22,core,realta-live,רחובות המדע,פרופ' אברהם הרשקו,5,5,,2,9500,unknown,unknown,active,medium,"Still listed, shows 'updated 18 Oct' - roughly 35 days on market. No price cut"
+2026-11-22,core,realta-live,רחובות המדע,פרופ' אפרים קציר,,4,98,4,7500,unknown,unknown,excluded,medium,4 rooms - context only. 23 days
+2026-11-22,core,realta-live,רחובות המדע,פרופ' אהרן צ'חנובר,11,4,161,8,12000,unknown,unknown,excluded,medium,"4 rooms - context only. 7 days since its 15 Nov re-list, still no price change"
