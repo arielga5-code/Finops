@@ -62,3 +62,5 @@ date_observed,zone,source,neighborhood,street,house_no,rooms,sqm,floor,price_ils
 2026-11-29,ring,yad2,נווה יהודה,"דרך אצ""ל",10,5,100,1,7000,unknown,unknown,active,low,Recurring - unchanged
 2026-11-29,ring,ad.co.il,רחובות החדשה,מקס ואמפרו שיין,8,5,147,,6200,unknown,unknown,active,low,"New this week. 147sqm at 6,200 is cheap per sqm; undated listing, needs confirmation"
 2026-11-29,ring,homeless,נווה יהודה,ארתור רופין,,5,120,4,6200,unknown,unknown,excluded,low,Listing dated January 2023 - not a current price
+2026-12-06,core,realta-live,רחובות המדע,,,5,161,8,12000,unknown,unknown,active,medium,"Still the only 5-room ask in the neighbourhood. 'Updated 25 Oct', now roughly 42 days, no price cut. At 161sqm not comparable to the subject unit"
+2026-12-06,core,realta-live,רחובות המדע,פרופ' אהרן צ'חנובר,11,4,161,8,12000,unknown,unknown,excluded,medium,"4 rooms - context only. 21 days since its re-list, still no price change"
