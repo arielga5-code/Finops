@@ -64,3 +64,6 @@ date_observed,zone,source,neighborhood,street,house_no,rooms,sqm,floor,price_ils
 2026-11-29,ring,homeless,נווה יהודה,ארתור רופין,,5,120,4,6200,unknown,unknown,excluded,low,Listing dated January 2023 - not a current price
 2026-12-06,core,realta-live,רחובות המדע,,,5,161,8,12000,unknown,unknown,active,medium,"Still the only 5-room ask in the neighbourhood. 'Updated 25 Oct', now roughly 42 days, no price cut. At 161sqm not comparable to the subject unit"
 2026-12-06,core,realta-live,רחובות המדע,פרופ' אהרן צ'חנובר,11,4,161,8,12000,unknown,unknown,excluded,medium,"4 rooms - context only. 21 days since its re-list, still no price change"
+2026-12-13,core,realta-live,רחובות המדע,,,5,161,8,12000,unknown,unknown,active,medium,"Still the only 5-room ask. 'Updated 25 Oct', now roughly 49 days, no price cut. 161sqm, not comparable to the subject unit"
+2026-12-13,core,realta-live,רחובות המדע,פרופ' אפרים קציר,12,4,,8,10600,unknown,unknown,excluded,medium,"NEW this week, 6 days old, mamad, no sqm given. 4 rooms so excluded, but notable: a 4-room ask on Katzir at 10,600 sits well above anything that has actually let"
+2026-12-13,core,realta-live,רחובות המדע,פרופ' אהרן צ'חנובר,11,4,161,8,12000,unknown,unknown,excluded,medium,"4 rooms - context only. 28 days, still no price change"
